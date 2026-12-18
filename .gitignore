@@ -1,0 +1,26 @@
+# Dataset files
+dataset/
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other generated model formats
+*.h5
+*.pkl
+*.joblib
