@@ -1,0 +1,9 @@
+{
+  "best_val_accuracy": 0.7963446378707886,
+  "test_accuracy": 0.7954085077650236,
+  "test_balanced_accuracy": 0.6230785700974053,
+  "test_macro_f1": 0.610862292124528,
+  "test_accuracy_tta": 0.7960837272113437,
+  "test_balanced_accuracy_tta": 0.6264866252755035,
+  "test_macro_f1_tta": 0.6153573678655506
+}
